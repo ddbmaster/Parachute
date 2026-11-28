@@ -25,7 +25,7 @@ public class Parachute : BasePlugin, IPluginConfig<ConfigGen>
 {
     public override string ModuleName => "CS2 Parachute";
     public override string ModuleAuthor => "ddbmaster";
-    public override string ModuleVersion => "1.6.1";
+    public override string ModuleVersion => "1.6.2";
 
     // Wie oft (in Ticks) waehrend des Gleitens das Zugriffsrecht erneut geprueft wird
     private const int PermissionRecheckTicks = 64;
